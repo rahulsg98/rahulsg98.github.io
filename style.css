@@ -1,0 +1,11 @@
+:root{color-scheme:dark}
+body{margin:0;background:#05050f;color:#ededf5;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:56px 24px 80px}
+h1{font-size:2.1rem;line-height:1.2;margin:0 0 8px}
+h2{font-size:1.2rem;margin:36px 0 8px}
+p,li{color:#c9c9d9}
+.sub{color:#a1a1b5;margin:0 0 28px}
+a{color:#a78bfa}
+nav{font-size:.95rem;margin-bottom:40px}
+nav a{margin-right:18px}
+footer{margin-top:56px;font-size:.9rem;color:#a1a1b5}
